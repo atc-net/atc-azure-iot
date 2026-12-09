@@ -25,8 +25,6 @@ public sealed class IotHubDeviceCreateCommand : AsyncCommand<IotHubDeviceCreateC
         IotHubDeviceCreateCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var deviceId = settings.DeviceId!;
         var iotHubService = IotHubServiceFactory.Create(
             settings.ConnectionString!,

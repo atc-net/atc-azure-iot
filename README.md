@@ -50,6 +50,7 @@ IoT library, which contains common services for Azure IotHub, DeviceProvisioning
   - [Update](#update)
   - [Usage](#usage)
     - [Option --help](#option---help)
+  - [⚙️ Environment Variables](#️-environment-variables)
 - [Atc.Azure.IoTEdge](#atcazureiotedge)
   - [Features](#features-5)
     - [Extensions](#extensions)
@@ -469,6 +470,19 @@ COMMANDS:
     dps       Operations related to Device Provisioning Service
     iothub    Operations related to IoT Hub
 ```
+
+## ⚙️ Environment Variables
+
+| Variable | Description |
+|----------|-------------|
+| `ATC_AZURE_IOT_NO_UPDATE_CHECK=1` | Disable the NuGet update check on startup |
+
+In a terminal, the tool starts with the ATC banner and checks nuget.org for a newer version, for at most 2 seconds.
+When there is one, it shows the `dotnet tool update -g atc-azure-iot` command.
+
+The banner and the update check are skipped when the output is redirected (a pipe, a CI log, a coding agent) and
+for `--version`, so standard output holds only the result. The update check is also skipped for `--help` and
+suppressed in CI environments (`CI` set to `true` or `1`).
 
 # Atc.Azure.IoTEdge
 

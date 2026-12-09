@@ -12,6 +12,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\Atc.Azure.IoT\Atc.Azure.IoT.csproj" />
+    <ProjectReference Include="..\..\src\Atc.Azure.IoT.CLI\Atc.Azure.IoT.CLI.csproj" />
   </ItemGroup>
 
 </Project>

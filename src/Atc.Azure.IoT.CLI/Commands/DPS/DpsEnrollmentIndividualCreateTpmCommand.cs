@@ -25,8 +25,6 @@ public sealed class DpsEnrollmentIndividualCreateTpmCommand : AsyncCommand<DpsEn
         DpsEnrollmentIndividualCreateTpmCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var dpsService = DeviceProvisioningServiceFactory.Create(
             settings.ConnectionString!,
             loggerFactory);
