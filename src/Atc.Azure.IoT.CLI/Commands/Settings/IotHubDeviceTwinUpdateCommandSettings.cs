@@ -16,7 +16,7 @@ public sealed class IotHubDeviceTwinUpdateCommandSettings : IotHubDeviceCommandS
 
         if (string.IsNullOrWhiteSpace(Tags))
         {
-            return ValidationResult.Error($"{nameof(Tags)} must be present.");
+            return ValidationResult.Error("--tags is not set.");
         }
 
         return ValidationResult.Success();

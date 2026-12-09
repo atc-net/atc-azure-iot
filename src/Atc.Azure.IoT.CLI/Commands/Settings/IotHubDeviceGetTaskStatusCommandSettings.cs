@@ -15,7 +15,7 @@ public sealed class IotHubDeviceGetTaskStatusCommandSettings : IotHubDeviceComma
 
         if (string.IsNullOrWhiteSpace(CorrelationId))
         {
-            return ValidationResult.Error($"{nameof(CorrelationId)} must be present.");
+            return ValidationResult.Error("--correlation-id is not set.");
         }
 
         return ValidationResult.Success();

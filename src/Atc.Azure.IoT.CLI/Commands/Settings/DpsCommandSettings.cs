@@ -16,7 +16,7 @@ public class DpsCommandSettings : ConnectionBaseCommandSettings
 
         if (string.IsNullOrWhiteSpace(RegistrationId))
         {
-            return ValidationResult.Error($"{nameof(RegistrationId)} must be present.");
+            return ValidationResult.Error("--registration-id is not set.");
         }
 
         return ValidationResult.Success();

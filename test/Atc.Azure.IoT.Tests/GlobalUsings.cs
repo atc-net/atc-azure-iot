@@ -2,6 +2,7 @@ global using System.Net;
 global using System.Text;
 global using System.Text.Json;
 global using Atc.Azure.IoT.CLI;
+global using Atc.Azure.IoT.CLI.Commands.Settings;
 global using Atc.Azure.IoT.CLI.Extensions;
 global using Atc.Azure.IoT.Exceptions;
 global using Atc.Azure.IoT.Extensions;
