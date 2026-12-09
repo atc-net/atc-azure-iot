@@ -453,14 +453,14 @@ Since the tool is published as a .NET Tool, it can be launched from anywhere usi
 atc-azure-iot --help
 
 USAGE:
-    atc-azure-iot.exe [OPTIONS] <COMMAND>
+    atc-azure-iot [OPTIONS] <COMMAND>
 
 EXAMPLES:
-    atc-azure-iot.exe iothub statistics -c <connection-string>
-    atc-azure-iot.exe iothub device create -c <connection-string> -d <device-id> --edge-enabled
-    atc-azure-iot.exe iothub device get -c <connection-string> -d <device-id>
-    atc-azure-iot.exe iothub device delete -c <connection-string> -d <device-id>
-    atc-azure-iot.exe dps enrollment individual all -c <connection-string>
+    atc-azure-iot iothub statistics -c <connection-string>
+    atc-azure-iot iothub device create -c <connection-string> -d <device-id> --edge-enabled
+    atc-azure-iot iothub device get -c <connection-string> -d <device-id>
+    atc-azure-iot iothub device delete -c <connection-string> -d <device-id>
+    atc-azure-iot dps enrollment individual all -c <connection-string>
 
 OPTIONS:
     -h, --help       Prints help information

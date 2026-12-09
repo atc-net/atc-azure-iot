@@ -41,4 +41,8 @@ public sealed class ProgramTests
         options.OptOutEnvironmentVariable.Should().Be("ATC_AZURE_IOT_NO_UPDATE_CHECK");
         options.CurrentVersion.Should().NotBeNull();
     }
+
+    [Fact]
+    public void GetDisplayVersion_IsTheVersionWithoutBuildMetadata()
+        => Program.GetDisplayVersion().Should().NotBeNullOrWhiteSpace().And.NotContain("+");
 }

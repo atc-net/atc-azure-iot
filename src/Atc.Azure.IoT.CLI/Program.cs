@@ -73,6 +73,16 @@ public static class Program
             OptOutEnvironmentVariable = NoUpdateCheckVariable,
         };
 
+    /// <summary>
+    /// The version of the tool that the banner and <c>--version</c> show: the informational version
+    /// without its <c>+</c> build metadata.
+    /// </summary>
+    /// <returns>The version, for example <c>3.0.0</c>.</returns>
+    public static string GetDisplayVersion()
+        => typeof(Program).Assembly
+            .GetCustomAttribute<AssemblyInformationalVersionAttribute>()
+            ?.InformationalVersion.Split('+')[0] ?? "dev";
+
     private static Task WriteStartupHeaderAsync(string[] args)
     {
         System.Console.OutputEncoding = Encoding.UTF8;
@@ -83,11 +93,6 @@ public static class Program
         // for a development build, in CI (CI=true) or when ATC_AZURE_IOT_NO_UPDATE_CHECK is set.
         return CliUpdateCheckHelper.CheckForUpdatesAsync(args, CreateUpdateCheckOptions());
     }
-
-    private static string GetDisplayVersion()
-        => typeof(Program).Assembly
-            .GetCustomAttribute<AssemblyInformationalVersionAttribute>()
-            ?.InformationalVersion.Split('+')[0] ?? "dev";
 
     private static string[] SetHelpArgumentIfNeeded(
         string[] args)
