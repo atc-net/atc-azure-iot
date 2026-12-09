@@ -25,8 +25,6 @@ public sealed class DpsEnrollmentIndividualGetCommand : AsyncCommand<DpsCommandS
         DpsCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var dpsService = DeviceProvisioningServiceFactory.Create(
             settings.ConnectionString!,
             loggerFactory);

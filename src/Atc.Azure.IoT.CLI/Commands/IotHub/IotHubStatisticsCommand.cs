@@ -25,8 +25,6 @@ public sealed class IotHubStatisticsCommand : AsyncCommand<ConnectionBaseCommand
         ConnectionBaseCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var iotHubService = IotHubServiceFactory.Create(
             settings.ConnectionString!,
             loggerFactory);

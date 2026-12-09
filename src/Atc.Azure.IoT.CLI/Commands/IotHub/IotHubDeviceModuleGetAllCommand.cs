@@ -25,8 +25,6 @@ public sealed class IotHubDeviceModuleGetAllCommand : AsyncCommand<IotHubDeviceC
         IotHubDeviceCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var iotHubService = IotHubServiceFactory.Create(
             settings.ConnectionString!,
             loggerFactory);

@@ -25,8 +25,6 @@ public sealed class IotHubDeviceModuleRemoveCommand : AsyncCommand<IotHubModuleC
         IotHubModuleCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var deviceId = settings.DeviceId!;
         var moduleId = settings.ModuleId!;
 

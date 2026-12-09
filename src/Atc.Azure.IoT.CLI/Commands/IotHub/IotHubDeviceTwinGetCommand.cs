@@ -25,8 +25,6 @@ public sealed class IotHubDeviceTwinGetCommand : AsyncCommand<IotHubDeviceComman
         IotHubDeviceCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var iotHubService = IotHubServiceFactory.Create(
             settings.ConnectionString!,
             loggerFactory);
