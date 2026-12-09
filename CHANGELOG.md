@@ -1,5 +1,28 @@
 # Changelog
 
+## [3.1.0](https://github.com/atc-net/atc-azure-iot/compare/v3.0.0...v3.1.0) (2026-12-09)
+
+
+### New features
+
+* **cli:** show the ATC startup banner and check NuGet for a newer version ([1af2052](https://github.com/atc-net/atc-azure-iot/commit/1af2052abea0e63d307fe51f6c279cd9b8860cb0))
+
+
+### Upgrades
+
+* **deps:** update Aspire packages with a known vulnerability ([2324a16](https://github.com/atc-net/atc-azure-iot/commit/2324a16e9e06adf0222f4bf5adf53d7bd894229d))
+* **deps:** update Atc.Console.Spectre to the newest version ([9b51d33](https://github.com/atc-net/atc-azure-iot/commit/9b51d3336006e8d1bf8d94a5879324517b9bb045))
+* **deps:** update the Atc packages to the newest versions ([79a12f4](https://github.com/atc-net/atc-azure-iot/commit/79a12f4602c55ef038c3c25e4f03067da566a774))
+* **deps:** update the NuGet packages to the newest .NET 10 versions ([b996838](https://github.com/atc-net/atc-azure-iot/commit/b996838037dada02a9514a5123e8c49addae051b))
+
+
+### Bug fixes
+
+* **cli:** exit with code 1 for invalid arguments ([b439486](https://github.com/atc-net/atc-azure-iot/commit/b43948673d4cb37a0e23e07af574ec66e2d0acc2))
+* **cli:** name the option in validation errors ([b859b12](https://github.com/atc-net/atc-azure-iot/commit/b859b1293f4697a00f3e331151cc7f4c675cd92e))
+* **cli:** print the version for -v and --version ([950adb1](https://github.com/atc-net/atc-azure-iot/commit/950adb1c983e72ff37d545c9bf96ac699f7043b6))
+* **cli:** refuse options a command does not have ([7314a20](https://github.com/atc-net/atc-azure-iot/commit/7314a2000409fb51067b6edb62e62d9b328888f4))
+
 ## [3.0.0](https://github.com/atc-net/atc-azure-iot/compare/v2.0.0...v3.0.0) (2026-11-02)
 
 
