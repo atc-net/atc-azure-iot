@@ -1,8 +1,8 @@
 namespace SimulationModule.Jobs;
 
-/// <summary>
+/// <content>
 /// PulsJob LoggerMessages.
-/// </summary>
+/// </content>
 public sealed partial class PulsJob
 {
     private readonly ILogger<PulsJob> logger;
