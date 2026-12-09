@@ -4,6 +4,7 @@ namespace Atc.Azure.Iot.Sample.EventViewer;
 /// Shows the events in the terminal: a live list, newest first, and the details of the selected event.
 /// ↑↓ select an event, Enter shows its properties and body, Esc goes back; in the details, ↑↓ and PgUp/PgDn scroll.
 /// </summary>
+/// <param name="feed">The feed with the latest events.</param>
 public sealed class EventViewerScreen(EventFeed feed)
 {
     // The lines around the list: the title, the table's borders and header, and the error line.

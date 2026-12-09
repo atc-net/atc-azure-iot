@@ -1,8 +1,8 @@
 namespace SimulationModule;
 
-/// <summary>
+/// <content>
 /// SimulationModuleService LoggerMessages.
-/// </summary>
+/// </content>
 public sealed partial class SimulationModuleService
 {
     private readonly ILogger logger;

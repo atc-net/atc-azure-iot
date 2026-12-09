@@ -1,8 +1,8 @@
 namespace OpcPublisherNodeManagerModule;
 
-/// <summary>
+/// <content>
 /// OpcPublisherNodeManagerModuleService LoggerMessages.
-/// </summary>
+/// </content>
 public sealed partial class OpcPublisherNodeManagerModuleService
 {
     private readonly ILogger<OpcPublisherNodeManagerModuleService> logger;

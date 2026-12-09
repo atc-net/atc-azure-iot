@@ -1,8 +1,8 @@
 namespace Atc.Azure.IoT.Services.DeviceProvisioning;
 
-/// <summary>
+/// <content>
 /// DeviceProvisioningManager LoggerMessages.
-/// </summary>
+/// </content>
 public sealed partial class DeviceProvisioningService
 {
     private readonly ILogger<DeviceProvisioningService> logger;

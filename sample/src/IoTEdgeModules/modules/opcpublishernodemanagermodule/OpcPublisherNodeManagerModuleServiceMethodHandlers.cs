@@ -1,9 +1,9 @@
 // ReSharper disable InvertIf
 namespace OpcPublisherNodeManagerModule;
 
-/// <summary>
+/// <content>
 /// OpcPublisherNodeManagerModuleService method handlers.
-/// </summary>
+/// </content>
 public sealed partial class OpcPublisherNodeManagerModuleService
 {
     private const int MaxNodesForPageSize = 250;

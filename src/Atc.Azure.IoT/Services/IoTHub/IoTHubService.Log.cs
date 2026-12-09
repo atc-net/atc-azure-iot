@@ -1,8 +1,8 @@
 namespace Atc.Azure.IoT.Services.IoTHub;
 
-/// <summary>
+/// <content>
 /// IoTHubService LoggerMessages.
-/// </summary>
+/// </content>
 public sealed partial class IoTHubService
 {
     private readonly ILogger<IoTHubService> logger;
