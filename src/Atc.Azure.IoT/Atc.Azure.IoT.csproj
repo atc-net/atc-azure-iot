@@ -18,11 +18,11 @@
 
   <ItemGroup>
     <PackageReference Include="Atc" Version="4.6.0" />
-    <PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.3.13" />
-    <PackageReference Include="Microsoft.Azure.Devices" Version="1.41.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.3.15" />
+    <PackageReference Include="Microsoft.Azure.Devices" Version="1.41.2" />
     <PackageReference Include="Microsoft.Azure.Devices.Provisioning.Security.Tpm" Version="1.14.4" />
-    <PackageReference Include="Microsoft.Azure.Devices.Provisioning.Service" Version="1.18.5" />
-    <PackageReference Include="Polly.Core" Version="8.8.0" />
+    <PackageReference Include="Microsoft.Azure.Devices.Provisioning.Service" Version="1.19.0" />
+    <PackageReference Include="Polly.Core" Version="8.9.1" />
   </ItemGroup>
 
 </Project>

@@ -12,7 +12,7 @@
   <ItemGroup>
     <PackageReference Include="Atc.Aspire.Hosting.Azure.IoTEdge" Version="1.1.1" />
     <PackageReference Include="Atc.Aspire.Hosting.Azure.IoTHub" Version="1.1.1" />
-    <PackageReference Include="LupusBytes.Aspire.Hosting.Azure.EventHubs.LiveExplorer" Version="2.1.9" />
+    <PackageReference Include="LupusBytes.Aspire.Hosting.Azure.EventHubs.LiveExplorer" Version="2.1.10" />
   </ItemGroup>
 
   <ItemGroup>
