@@ -18,6 +18,15 @@ public sealed class ProgramProcessTests
     }
 
     [Fact]
+    public async Task OptionTheCommandDoesNotHave_ExitsWithFailureAndNamesTheOption()
+    {
+        var result = await CliRunner.Run("iothub", "statistics", "-c", "x", "--nope");
+
+        result.ExitCode.Should().Be(ConsoleExitStatusCodes.Failure);
+        (result.StandardOutput + result.StandardError).Should().Contain("nope");
+    }
+
+    [Fact]
     public async Task ValidationError_ExitsWithFailureAndNamesTheOption()
     {
         var result = await CliRunner.Run("iothub", "device", "get", "-c", "HostName=example.azure-devices.net");
