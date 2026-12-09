@@ -26,14 +26,14 @@ public sealed class DpsEnrollmentIndividualCreateTpmCommandSettings : DpsCommand
             return validationResult;
         }
 
-        if (string.IsNullOrWhiteSpace(RegistrationId))
+        if (string.IsNullOrWhiteSpace(EndorsementKey))
         {
-            return ValidationResult.Error($"{nameof(RegistrationId)} must be present.");
+            return ValidationResult.Error("--endorsement-key is not set.");
         }
 
         if (string.IsNullOrWhiteSpace(DeviceId))
         {
-            return ValidationResult.Error($"{nameof(DeviceId)} must be present.");
+            return ValidationResult.Error("--device-id is not set.");
         }
 
         return ValidationResult.Success();

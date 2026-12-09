@@ -25,12 +25,12 @@ public sealed class IotHubDeviceUploadSupportBundleCommandSettings : IotHubDevic
 
         if (string.IsNullOrWhiteSpace(SasUrl))
         {
-            return ValidationResult.Error($"{nameof(SasUrl)} must be present.");
+            return ValidationResult.Error("--sas-url is not set.");
         }
 
         if (!Uri.TryCreate(SasUrl, UriKind.Absolute, out _))
         {
-            return ValidationResult.Error($"{nameof(SasUrl)} must be a valid absolute URI)");
+            return ValidationResult.Error("--sas-url must be an absolute URI.");
         }
 
         return ValidationResult.Success();
