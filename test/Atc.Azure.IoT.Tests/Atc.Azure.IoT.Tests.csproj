@@ -7,7 +7,7 @@
 
   <ItemGroup>
     <PackageReference Include="Atc" Version="4.6.0" />
-    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.14" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.16" />
   </ItemGroup>
 
   <ItemGroup>
